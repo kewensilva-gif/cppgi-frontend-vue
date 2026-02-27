@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    color: #404040;
+}
+
+/* Estilização scrollbar */
+body::-webkit-scrollbar {
+    width: 10px; 
+}
+body::-webkit-scrollbar-track {
+    background: gray;
+}
+body::-webkit-scrollbar-thumb {
+    background-color: #DC3F39;
+    border-radius: 20px;
+    border: 3px solid #DC3F39;
+}
+
+.background-candy-stripes {
+    background: radial-gradient(closest-side at 25% 25%, #dc3f39 99%, #0000 101%) 32px 32px/calc(2*32px) calc(2*32px),
+        radial-gradient(closest-side at 25% 25%, #dc3f39 99%, #0000 101%) 0 0/calc(2*32px) calc(2*32px),
+        radial-gradient(closest-side at 50% 50%, #eb9390 98%, #0000) 0 0/32px 32px,
+        repeating-conic-gradient(#eb9390 0 25%, #dc3f39 0 50%) calc(.5*32px) 0/calc(2*32px) 32px;
+}
+
+.input-style {
+    @apply border !border-gray-400 rounded-md px-2 py-2 w-full outline-red-300 outline-1 placeholder:text-gray-400 placeholder:text-sm;
+}
+
+.btn-style {
+    @apply bg-orangePrimary text-white py-2 rounded-lg font-light;
+}
+
+
+figcaption {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+.h2-size {
+    @apply text-[28px]
+}
+.h3-size {
+    @apply text-[20px]
+}
+.h4-size {
+    @apply text-[16px]
+}
